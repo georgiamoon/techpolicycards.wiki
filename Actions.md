@@ -15,3 +15,8 @@
 * You can please some people all of the time
 * UX Rule (crypto cards take one less keeper)
 * Program officer (some thing happens)
+* Rage quit
+* Sheep farm (Should this be a goal?)
+* Charismatic Wrong Person
+* offline protest
+* For profit contractor
