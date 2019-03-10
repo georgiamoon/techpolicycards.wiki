@@ -1,4 +1,4 @@
-Information for the project is in the documentation and the [readme](readme.md). The wiki will be a temporary placeholder for notes.
+Information for the project is in the documentation and the [readme](https://github.com/georgiamoon/techpolicycardgame/blob/master/README.md). The wiki will be a temporary placeholder for notes.
 
 ### Action Ideas:
 * Midnight vote
