@@ -5,7 +5,7 @@
 * Root password (action)
 * Updated OS too early (action)
 * Legalization of hackback (rule or action)
-* Man on the tour project
+* Man on the tor project
 * Glass ceiling
 * Expose article
 * Wrong Collaboration
