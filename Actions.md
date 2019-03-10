@@ -20,3 +20,19 @@
 * Charismatic Wrong Person
 * offline protest
 * For profit contractor
+* Verbosity: logs or lawyers
+* Subpoena as action. Like go fish or draw one card from every have
+* Consolidated merger should allow two players to use their keepers for one goal.
+* Gold Standard should be a card.
+* Editorial release should be a card.
+* Anonymous should be a thing.
+* Mesh networking.
+* Ipv6
+* Feature deprecation
+* Tech company acquisition
+* Disinformation
+* Publish or perish
+* Open access // tenure card
+* Carrier grade Nat
+* Remote exploit (steal a keeper)
+* Botnet (action, use any keepers on the table as if they were your own)
