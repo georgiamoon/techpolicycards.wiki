@@ -36,3 +36,4 @@
 * Carrier grade Nat
 * Remote exploit (steal a keeper)
 * Botnet (action, use any keepers on the table as if they were your own)
+* Phishing (take another plays card from their hand)
