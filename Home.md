@@ -35,3 +35,4 @@ Information for the project is in the documentation and the [readme](https://git
 * Are there countries in the deck?
 * More basic cards. Draw x, discard x, x goals in play.
 * Cooperative more
+* More destructive cards
